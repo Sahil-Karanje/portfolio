@@ -65,7 +65,7 @@ export default function Navbar() {
             </a>
           ))}
           <a
-            href="/Sahil_Karanje_Resume.pdf"
+            href="/Sahil_Karanje_React_Developer_Resume.pdf"
             target="_blank"
             rel="noopener noreferrer"
             className="px-4 py-2 text-sm border border-accent/40 text-accent rounded-lg hover:bg-accent/10 transition-all duration-200"
@@ -113,7 +113,7 @@ export default function Navbar() {
               </a>
             ))}
             <a
-              href="/Sahil_Karanje_Resume.pdf"
+              href="/Sahil_Karanje_React_Developer_Resume.pdf"
               target="_blank"
               rel="noopener noreferrer"
               className="text-accent text-sm"

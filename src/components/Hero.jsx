@@ -69,7 +69,7 @@ export default function Hero() {
   }, [])
 
   return (
-    <section className="relative min-h-screen flex items-center overflow-hidden">
+    <section id='hero' className="relative min-h-screen flex items-center overflow-hidden">
       {/* Grid overlay */}
       <div
         className="absolute inset-0 pointer-events-none opacity-[0.03]"
@@ -125,7 +125,7 @@ export default function Hero() {
           </a>
 
           <a
-            href="/Sahil_Karanje_Resume.pdf"
+            href="/Sahil_Karanje_React_Developer_Resume.pdf"
             target="_blank"
             rel="noopener noreferrer"
             className="px-7 py-3.5 rounded-xl font-display font-semibold text-sm border border-border text-muted hover:text-text hover:border-border/80 transition-all duration-200"
